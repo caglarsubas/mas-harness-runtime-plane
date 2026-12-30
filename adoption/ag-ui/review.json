@@ -1,0 +1,73 @@
+{
+  "gates": {
+    "G1": "CLAIMED",
+    "G2": "PART_OPEN"
+  },
+  "evidenceState": "PACKET_PUBLISHED",
+  "pinnedAt": "2026-11-21T04:06:43Z",
+  "releaseAge": [
+    {
+      "entry": "sdks/typescript/packages/proto/src/proto/events.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "uploadTime": "2026-11-05T13:37:09.314Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "sdks/typescript/packages/proto/src/proto/patch.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "uploadTime": "2026-11-05T13:37:09.314Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "sdks/typescript/packages/proto/src/proto/types.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "uploadTime": "2026-11-05T13:37:09.314Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "@ag-ui/core@1.0.4",
+      "uploadTime": "2026-11-05T13:32:59.965Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "@ag-ui/proto@1.0.4",
+      "uploadTime": "2026-11-05T13:37:09.314Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "@bufbuild/protobuf@2.17.0",
+      "uploadTime": "2026-11-05T08:39:21.506Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "@copilotkit/react-core@1.88.0",
+      "uploadTime": "2026-11-13T23:31:36.625Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "@copilotkit/react-ui@1.88.0",
+      "uploadTime": "2026-11-13T23:30:54.366Z",
+      "state": "OLD_ENOUGH"
+    },
+    {
+      "entry": "@protobuf-ts/protoc@2.11.1",
+      "uploadTime": "2025-06-18T19:58:15.363Z",
+      "state": "OLD_ENOUGH"
+    }
+  ],
+  "licenceFileAtCommit": "NOT_READ",
+  "open": [
+    {
+      "review": "signatures-and-provenance",
+      "state": "OPEN",
+      "reason": "No approved run read the signatures or provenance attestations of the 6 npm packages."
+    },
+    {
+      "review": "known-vulnerabilities",
+      "state": "OPEN",
+      "reason": "No approved run read a source of known vulnerabilities for the 6 npm packages or for the upstream of the 3 .proto files."
+    },
+    {
+      "review": "licence-and-notice-texts",
+      "state": "OPEN",
+      "reason": "The licences are the declared ones. No licence or notice text was read, neither in the 6 mirrored tarballs nor at commit d540f593: the owner's answer allows exactly 3 file reads there."
+    }
+  ]
+}

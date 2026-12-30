@@ -1,0 +1,16 @@
+NOTICE for adoption/ag-ui (RUN-UI-ADOPT-PINS-001A)
+
+This folder is a record. This repository holds none of the bytes of the parts below; our copies lie in the owner-held mirror.
+Each line gives the licence that the part's npm registry metadata declares; the 3 .proto files take it from @ag-ui/proto 1.0.4.
+No licence text, copyright line or NOTICE file of these parts was read. A packet that ships a copy, or code made from one,
+reads them first and carries what they ask for.
+
+- sdks/typescript/packages/proto/src/proto/events.proto@d540f5934429bd548ba9c53da286028958e7506a: MIT
+- sdks/typescript/packages/proto/src/proto/patch.proto@d540f5934429bd548ba9c53da286028958e7506a: MIT
+- sdks/typescript/packages/proto/src/proto/types.proto@d540f5934429bd548ba9c53da286028958e7506a: MIT
+- @ag-ui/core@1.0.4: MIT
+- @ag-ui/proto@1.0.4: MIT
+- @bufbuild/protobuf@2.17.0: (Apache-2.0 AND BSD-3-Clause)
+- @copilotkit/react-core@1.88.0: MIT
+- @copilotkit/react-ui@1.88.0: MIT
+- @protobuf-ts/protoc@2.11.1: Apache-2.0
