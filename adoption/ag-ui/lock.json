@@ -1,0 +1,282 @@
+{
+  "quarantine": {
+    "minimumDays": 7,
+    "source": "OWNER_DECISION",
+    "decisionRef": "OQ-6 (owner 2026-11-20 18:39, '7 days + security exemption (Recommended)'), recorded as a decision in lock 74 or 75",
+    "policyItem": "SUPPLY-QUARANTINE-001",
+    "exemption": {
+      "kind": "SECURITY_UPDATE",
+      "used": false
+    }
+  },
+  "pinnedAt": "2026-11-21T04:06:43Z",
+  "scopeStatement": "Scope R (owner 'Narrow scope (Recommended)', ORC-R05-SCOPE-R): mirrored are the adopted AG-UI server side (@ag-ui/proto and its dependency closure) and the two @copilotkit roots' own tarballs. The records-only closure of the @copilotkit roots (565 entries in the sizing run, report b67c80ff, including the deprecated hast 1.0.0 taken there under option A) is not mirrored: this is scope, not a gap. The repository that builds the reference UI pins that closure in its own dossier.",
+  "manifests": [
+    {
+      "object": "manifests/RUN-UI-ADOPT-001A/20261121T040643Z.json",
+      "sha256": "d4007ca25279998ff87e3911a4388430a74d28822ec77d96eefcffc1c73c5bd4",
+      "generation": "1795235498454905",
+      "job": "r05uiadoptfetch6",
+      "mirrorCheck": {
+        "name": "mck9",
+        "resultSha256": "25ba6aca1320c889c4f024d2c1dbe1c929279165644a85da81e317cbaa615176"
+      }
+    },
+    {
+      "object": "manifests/RUN-UI-ADOPT-001A/proto-d540f593.json",
+      "sha256": "561e9dce0f1a6baa914369446c30968695577b6af1477b12b8a58d95b3c65e4e",
+      "generation": "1795264045397571",
+      "job": "r05uiadoptread1b",
+      "mirrorCheck": {
+        "name": "mck10",
+        "resultSha256": "2fe99c3dcf0f2c72ea51baf696c3fd6393cc3e719a8e3573f0c9e167732c4128"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "source": "git",
+      "kind": "upstream-definitions",
+      "repository": "ag-ui-protocol/ag-ui",
+      "tag": "@ag-ui/proto@1.0.4",
+      "commit": "d540f5934429bd548ba9c53da286028958e7506a",
+      "path": "sdks/typescript/packages/proto/src/proto/events.proto",
+      "sha256": "b311214f85c8c399d7ac90ba9e3cf64f78bc1c1557ab6c47f2536aa48540b9ab",
+      "gitBlobSha1": "f8e9c63f11dbb7160f452e6a4e290933fd226b18",
+      "size": 27844,
+      "mirrorKey": "sha256/b311214f85c8c399d7ac90ba9e3cf64f78bc1c1557ab6c47f2536aa48540b9ab",
+      "generation": "1795264044963225",
+      "licence": "MIT",
+      "definitionsForm": {
+        "form": "protobuf",
+        "provenance": "release-tag",
+        "folder": "sdks/typescript/packages/proto",
+        "tagObjectType": "commit",
+        "treeTruncated": false,
+        "treesReplySha": "d540f5934429bd548ba9c53da286028958e7506a",
+        "commitRead": "commit id known"
+      },
+      "readApproval": "ORC-R05-AGUI-PROTO"
+    },
+    {
+      "source": "git",
+      "kind": "upstream-definitions",
+      "repository": "ag-ui-protocol/ag-ui",
+      "tag": "@ag-ui/proto@1.0.4",
+      "commit": "d540f5934429bd548ba9c53da286028958e7506a",
+      "path": "sdks/typescript/packages/proto/src/proto/patch.proto",
+      "sha256": "a1aa17b357fe712b0a70569b03368cce00d8c8a1783a8aa97f7239aa9cb05fd1",
+      "gitBlobSha1": "bc2bff6fd97567975a32d2a54ed02dd9b1acda4e",
+      "size": 1580,
+      "mirrorKey": "sha256/a1aa17b357fe712b0a70569b03368cce00d8c8a1783a8aa97f7239aa9cb05fd1",
+      "generation": "1795264045213252",
+      "licence": "MIT",
+      "definitionsForm": {
+        "form": "protobuf",
+        "provenance": "release-tag",
+        "folder": "sdks/typescript/packages/proto",
+        "tagObjectType": "commit",
+        "treeTruncated": false,
+        "treesReplySha": "d540f5934429bd548ba9c53da286028958e7506a",
+        "commitRead": "commit id known"
+      },
+      "readApproval": "ORC-R05-AGUI-PROTO"
+    },
+    {
+      "source": "git",
+      "kind": "upstream-definitions",
+      "repository": "ag-ui-protocol/ag-ui",
+      "tag": "@ag-ui/proto@1.0.4",
+      "commit": "d540f5934429bd548ba9c53da286028958e7506a",
+      "path": "sdks/typescript/packages/proto/src/proto/types.proto",
+      "sha256": "aa3d5017168336e152300d4328162b5cd41dbab9efba92593c13b79b4d50bc6a",
+      "gitBlobSha1": "46866cf9041f7ab528f4e9a01a5b7ae87361512c",
+      "size": 13078,
+      "mirrorKey": "sha256/aa3d5017168336e152300d4328162b5cd41dbab9efba92593c13b79b4d50bc6a",
+      "generation": "1795264045303629",
+      "licence": "MIT",
+      "definitionsForm": {
+        "form": "protobuf",
+        "provenance": "release-tag",
+        "folder": "sdks/typescript/packages/proto",
+        "tagObjectType": "commit",
+        "treeTruncated": false,
+        "treesReplySha": "d540f5934429bd548ba9c53da286028958e7506a",
+        "commitRead": "commit id known"
+      },
+      "readApproval": "ORC-R05-AGUI-PROTO"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "npm-artifact",
+      "name": "@ag-ui/core",
+      "version": "1.0.4",
+      "filename": "core-1.0.4.tgz",
+      "sha256": "2cd54a879083e0c351e8c38861b1d2e2b7355a5712b7128da690257c687dad19",
+      "integrity": "sha512-Z/G3UXYRyZ/1LcOtCCf6RJiFPTjRqaNublW/kQ7wsfiP4Qw5oIVmvO6NkUQYoqCoMXuXggyD3MMH2Td5OVKECQ==",
+      "size": 193883,
+      "uploadTime": "2026-11-05T13:32:59.965Z",
+      "licence": "MIT",
+      "mirrorKey": "sha256/2cd54a879083e0c351e8c38861b1d2e2b7355a5712b7128da690257c687dad19",
+      "generation": "1795235495866577",
+      "lifecycleScripts": [],
+      "role": "closure-of-reference",
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "npm-artifact",
+      "name": "@ag-ui/proto",
+      "version": "1.0.4",
+      "filename": "proto-1.0.4.tgz",
+      "sha256": "f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501",
+      "integrity": "sha512-+OAa2w1ELijSwNgNGvMDCIx5rFO+1NQDpwzoq1oXwE4L0qWciZnhIisocVzAKjtH7Ac/ONSyYR1t4qG3kMzRkw==",
+      "size": 154826,
+      "uploadTime": "2026-11-05T13:37:09.314Z",
+      "licence": "MIT",
+      "mirrorKey": "sha256/f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501",
+      "generation": "1795235496199951",
+      "lifecycleScripts": [],
+      "role": "reference-package",
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6",
+      "definitionsFinding": {
+        "d": "fail-d",
+        "tarballProto": [],
+        "tarballOtherCount": 14,
+        "tagTreeProto": [
+          "sdks/typescript/packages/proto/src/proto/events.proto",
+          "sdks/typescript/packages/proto/src/proto/patch.proto",
+          "sdks/typescript/packages/proto/src/proto/types.proto"
+        ]
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "npm-artifact",
+      "name": "@bufbuild/protobuf",
+      "version": "2.17.0",
+      "filename": "protobuf-2.17.0.tgz",
+      "sha256": "3a630d8050f699f16588c1286cc7f22a1c8e2610969f5be69bd3cf97967d92ab",
+      "integrity": "sha512-hcPkSz6D7MiTU/5VBBhK+kxaYDoOdQ6yJRFJ3kS8Nydp+VZXfg1vrpABKPNod8bXMufsVCmiUJVIKFzCzta4uw==",
+      "size": 254167,
+      "uploadTime": "2026-11-05T08:39:21.506Z",
+      "licence": "(Apache-2.0 AND BSD-3-Clause)",
+      "mirrorKey": "sha256/3a630d8050f699f16588c1286cc7f22a1c8e2610969f5be69bd3cf97967d92ab",
+      "generation": "1795235496403741",
+      "lifecycleScripts": [],
+      "role": "closure-of-reference",
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "npm-artifact",
+      "name": "@copilotkit/react-core",
+      "version": "1.88.0",
+      "filename": "react-core-1.88.0.tgz",
+      "sha256": "d6cc2aca286b88dbe5ec282a4614146c9b6803ba4ca4121c858093f6d3139f4c",
+      "integrity": "sha512-bo7iI+SM+zr4q5wD5UACii35CWhCYkKijpsEZJ1ohvAgcHVyuybLSgW8kmUMhSf8q2rD4JKFRVGv71oHKTI7hg==",
+      "size": 2668439,
+      "uploadTime": "2026-11-13T23:31:36.625Z",
+      "licence": "MIT",
+      "mirrorKey": "sha256/d6cc2aca286b88dbe5ec282a4614146c9b6803ba4ca4121c858093f6d3139f4c",
+      "generation": "1795235497863682",
+      "lifecycleScripts": [],
+      "role": "records-only",
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "npm-artifact",
+      "name": "@copilotkit/react-ui",
+      "version": "1.88.0",
+      "filename": "react-ui-1.88.0.tgz",
+      "sha256": "f8925cfad4ec9241001ea876b52cdae228293d5f9e2b8508015ab7ff1eca03c0",
+      "integrity": "sha512-ucYnmIRji/1I+CLYE4qnk+DeSJC4x1O7+kJ9bAfpvPr1njzW6x5srNbz6IS946AnVDbxaip8aM7hNeXIOY1wJQ==",
+      "size": 422903,
+      "uploadTime": "2026-11-13T23:30:54.366Z",
+      "licence": "MIT",
+      "mirrorKey": "sha256/f8925cfad4ec9241001ea876b52cdae228293d5f9e2b8508015ab7ff1eca03c0",
+      "generation": "1795235498211837",
+      "lifecycleScripts": [],
+      "role": "records-only",
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "npm-artifact",
+      "name": "@protobuf-ts/protoc",
+      "version": "2.11.1",
+      "filename": "protoc-2.11.1.tgz",
+      "sha256": "32e9679b37b45ab7fe59097d06fe39e094f72fba612449f622b3cf0826ba38d2",
+      "integrity": "sha512-mUZJaV0daGO6HUX90o/atzQ6A7bbN2RSuHtdwo8SSF2Qoe3zHwa4IHyCN1evftTeHfLmdz+45qo47sL+5P8nyg==",
+      "size": 6092,
+      "uploadTime": "2025-06-18T19:58:15.363Z",
+      "licence": "Apache-2.0",
+      "mirrorKey": "sha256/32e9679b37b45ab7fe59097d06fe39e094f72fba612449f622b3cf0826ba38d2",
+      "generation": "1795235498363186",
+      "lifecycleScripts": [],
+      "role": "closure-of-reference",
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "peer",
+      "name": "zod",
+      "declaredRange": "^3.25.18 || ^4.0.0",
+      "peer": true,
+      "declaredBy": {
+        "name": "@ag-ui/proto",
+        "version": "1.0.4"
+      },
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "peer",
+      "name": "react",
+      "declaredRange": "^18 || ^19 || ^19.0.0-rc",
+      "peer": true,
+      "declaredBy": {
+        "name": "@copilotkit/react-core",
+        "version": "1.88.0"
+      },
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "peer",
+      "name": "react-dom",
+      "declaredRange": "^18 || ^19 || ^19.0.0-rc",
+      "peer": true,
+      "declaredBy": {
+        "name": "@copilotkit/react-core",
+        "version": "1.88.0"
+      },
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "peer",
+      "name": "zod",
+      "declaredRange": ">=3.25",
+      "peer": true,
+      "declaredBy": {
+        "name": "@copilotkit/react-core",
+        "version": "1.88.0"
+      },
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    },
+    {
+      "ecosystem": "npm",
+      "kind": "peer",
+      "name": "react",
+      "declaredRange": "^18 || ^19 || ^19.0.0-rc",
+      "peer": true,
+      "declaredBy": {
+        "name": "@copilotkit/react-ui",
+        "version": "1.88.0"
+      },
+      "fetchApproval": "OWNER_ITEM_FETCH_BATCH 017a0db6"
+    }
+  ]
+}

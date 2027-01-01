@@ -1,0 +1,85 @@
+{
+  "class": "DEFAULT_ALLOWED",
+  "exceptions": [],
+  "entries": [
+    {
+      "entry": "sdks/typescript/packages/proto/src/proto/events.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "derived from npm entry @ag-ui/proto 1.0.4 (sha256 f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501)"
+    },
+    {
+      "entry": "sdks/typescript/packages/proto/src/proto/patch.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "derived from npm entry @ag-ui/proto 1.0.4 (sha256 f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501)"
+    },
+    {
+      "entry": "sdks/typescript/packages/proto/src/proto/types.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "derived from npm entry @ag-ui/proto 1.0.4 (sha256 f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501)"
+    },
+    {
+      "entry": "@ag-ui/core@1.0.4",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "npm registry version metadata, license field; no licence file read or hashed"
+    },
+    {
+      "entry": "@ag-ui/proto@1.0.4",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "npm registry version metadata, license field; no licence file read or hashed"
+    },
+    {
+      "entry": "@bufbuild/protobuf@2.17.0",
+      "licence": "(Apache-2.0 AND BSD-3-Clause)",
+      "terms": [
+        "Apache-2.0",
+        "BSD-3-Clause"
+      ],
+      "basis": "npm registry version metadata, license field; no licence file read or hashed"
+    },
+    {
+      "entry": "@copilotkit/react-core@1.88.0",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "npm registry version metadata, license field; no licence file read or hashed"
+    },
+    {
+      "entry": "@copilotkit/react-ui@1.88.0",
+      "licence": "MIT",
+      "terms": [
+        "MIT"
+      ],
+      "basis": "npm registry version metadata, license field; no licence file read or hashed"
+    },
+    {
+      "entry": "@protobuf-ts/protoc@2.11.1",
+      "licence": "Apache-2.0",
+      "terms": [
+        "Apache-2.0"
+      ],
+      "basis": "npm registry version metadata, license field; no licence file read or hashed"
+    }
+  ],
+  "duties": {
+    "Apache-2.0": "keep the licence text, the notices and any NOTICE file; mark changed files",
+    "BSD-3-Clause": "keep the copyright line, the conditions and the disclaimer; no use of the names to endorse",
+    "MIT": "keep the copyright line and the permission text"
+  },
+  "peers": "no licence is recorded for a peer: it has no version and no bytes here"
+}

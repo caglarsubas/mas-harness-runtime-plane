@@ -1,0 +1,388 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "sdks/typescript/packages/proto/src/proto/events.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "name": "sdks/typescript/packages/proto/src/proto/events.proto",
+      "version": "d540f5934429bd548ba9c53da286028958e7506a",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b311214f85c8c399d7ac90ba9e3cf64f78bc1c1557ab6c47f2536aa48540b9ab"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "27844"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/b311214f85c8c399d7ac90ba9e3cf64f78bc1c1557ab6c47f2536aa48540b9ab"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "derived from npm entry @ag-ui/proto 1.0.4 (sha256 f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501)"
+        },
+        {
+          "name": "planeon:gitBlobSha1",
+          "value": "f8e9c63f11dbb7160f452e6a4e290933fd226b18"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "sdks/typescript/packages/proto/src/proto/patch.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "name": "sdks/typescript/packages/proto/src/proto/patch.proto",
+      "version": "d540f5934429bd548ba9c53da286028958e7506a",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1aa17b357fe712b0a70569b03368cce00d8c8a1783a8aa97f7239aa9cb05fd1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "1580"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/a1aa17b357fe712b0a70569b03368cce00d8c8a1783a8aa97f7239aa9cb05fd1"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "derived from npm entry @ag-ui/proto 1.0.4 (sha256 f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501)"
+        },
+        {
+          "name": "planeon:gitBlobSha1",
+          "value": "bc2bff6fd97567975a32d2a54ed02dd9b1acda4e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "sdks/typescript/packages/proto/src/proto/types.proto@d540f5934429bd548ba9c53da286028958e7506a",
+      "name": "sdks/typescript/packages/proto/src/proto/types.proto",
+      "version": "d540f5934429bd548ba9c53da286028958e7506a",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aa3d5017168336e152300d4328162b5cd41dbab9efba92593c13b79b4d50bc6a"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "13078"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/aa3d5017168336e152300d4328162b5cd41dbab9efba92593c13b79b4d50bc6a"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "derived from npm entry @ag-ui/proto 1.0.4 (sha256 f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501)"
+        },
+        {
+          "name": "planeon:gitBlobSha1",
+          "value": "46866cf9041f7ab528f4e9a01a5b7ae87361512c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "@ag-ui/core@1.0.4",
+      "name": "@ag-ui/core",
+      "version": "1.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cd54a879083e0c351e8c38861b1d2e2b7355a5712b7128da690257c687dad19"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "67f1b7517611c99ff52dc3ad0827fa4498853d38d1a9a36e6e55bf910ef0b1f88fe10c39a08566bcee8d914418a2a0a8317b97820c83dcc307d9377939528409"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "193883"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/2cd54a879083e0c351e8c38861b1d2e2b7355a5712b7128da690257c687dad19"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "npm registry version metadata, license field; no licence file read or hashed"
+        }
+      ],
+      "purl": "pkg:npm/%40ag-ui/core@1.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "@ag-ui/proto@1.0.4",
+      "name": "@ag-ui/proto",
+      "version": "1.0.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f8e01adb0d442e28d2c0d80d1af303088c79ac53bed4d403a70ce8ab5a17c04e0bd2a59c8999e1222b28715cc02a3b47ec073f38d4b2611d6de2a1b790ccd193"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "154826"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/f351b5f7ac651330d9e75c395f397540174f85a63fcfad33488dd949f3460501"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "npm registry version metadata, license field; no licence file read or hashed"
+        }
+      ],
+      "purl": "pkg:npm/%40ag-ui/proto@1.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "@bufbuild/protobuf@2.17.0",
+      "name": "@bufbuild/protobuf",
+      "version": "2.17.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3a630d8050f699f16588c1286cc7f22a1c8e2610969f5be69bd3cf97967d92ab"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "85c3e44b3e83ecc89353fe5504184afa4c5a603a0e750eb2251149de44bc372769f956577e0d6fae900128f36877c6d732e7ec5429a2509548285cc2ced6b8bb"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "(Apache-2.0 AND BSD-3-Clause)"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "254167"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/3a630d8050f699f16588c1286cc7f22a1c8e2610969f5be69bd3cf97967d92ab"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "npm registry version metadata, license field; no licence file read or hashed"
+        }
+      ],
+      "purl": "pkg:npm/%40bufbuild/protobuf@2.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "@copilotkit/react-core@1.88.0",
+      "name": "@copilotkit/react-core",
+      "version": "1.88.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d6cc2aca286b88dbe5ec282a4614146c9b6803ba4ca4121c858093f6d3139f4c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6e8ee223e48cfb3af8ab9c03e540028a2df90968426242a28e9b04649d6886f020707572bb26cb4a05bc92650c8527fcab6ac3e092854551afef5a0729323b86"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "2668439"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/d6cc2aca286b88dbe5ec282a4614146c9b6803ba4ca4121c858093f6d3139f4c"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "npm registry version metadata, license field; no licence file read or hashed"
+        }
+      ],
+      "purl": "pkg:npm/%40copilotkit/react-core@1.88.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "@copilotkit/react-ui@1.88.0",
+      "name": "@copilotkit/react-ui",
+      "version": "1.88.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f8925cfad4ec9241001ea876b52cdae228293d5f9e2b8508015ab7ff1eca03c0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b9c6279884638bfd48f822d8138aa793e0de4890b8c753bbfa427d6c07e9bcfaf59e3cd6eb1e6cacd6f3e884bde3a0275436f16a2a7c68cee135e5c8398d7025"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "422903"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/f8925cfad4ec9241001ea876b52cdae228293d5f9e2b8508015ab7ff1eca03c0"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "npm registry version metadata, license field; no licence file read or hashed"
+        }
+      ],
+      "purl": "pkg:npm/%40copilotkit/react-ui@1.88.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "@protobuf-ts/protoc@2.11.1",
+      "name": "@protobuf-ts/protoc",
+      "version": "2.11.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32e9679b37b45ab7fe59097d06fe39e094f72fba612449f622b3cf0826ba38d2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "994649695d1d6863ba1d45fdd28fdab7343a03b6db376452b87b5dc28f12485d90a1edf31f06b8207c823757af7ed4de1df2e6773fb8e6aa38eec2fee4ff27ca"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "planeon:size",
+          "value": "6092"
+        },
+        {
+          "name": "planeon:mirrorKey",
+          "value": "sha256/32e9679b37b45ab7fe59097d06fe39e094f72fba612449f622b3cf0826ba38d2"
+        },
+        {
+          "name": "planeon:licenceBasis",
+          "value": "npm registry version metadata, license field; no licence file read or hashed"
+        }
+      ],
+      "purl": "pkg:npm/%40protobuf-ts/protoc@2.11.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "peer zod of @ag-ui/proto@1.0.4",
+      "name": "zod",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "planeon:declaredRange",
+          "value": "^3.25.18 || ^4.0.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "peer react of @copilotkit/react-core@1.88.0",
+      "name": "react",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "planeon:declaredRange",
+          "value": "^18 || ^19 || ^19.0.0-rc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "peer react-dom of @copilotkit/react-core@1.88.0",
+      "name": "react-dom",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "planeon:declaredRange",
+          "value": "^18 || ^19 || ^19.0.0-rc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "peer zod of @copilotkit/react-core@1.88.0",
+      "name": "zod",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "planeon:declaredRange",
+          "value": ">=3.25"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "peer react of @copilotkit/react-ui@1.88.0",
+      "name": "react",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "planeon:declaredRange",
+          "value": "^18 || ^19 || ^19.0.0-rc"
+        }
+      ]
+    }
+  ]
+}
